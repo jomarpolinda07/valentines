@@ -30,7 +30,7 @@ def yes_clicked():
     # Change text
     label.config(text="💘 Date Details 💘")
     message.config(
-        text="📍 Place: Coffee Shop ☕\n⏰ Time: 6:00 PM",
+        text="📍 Place: The lonewolf cafe ☕\n⏰ Time: 4:00 PM",
         font=("Arial", 16)
     )
 
@@ -66,3 +66,4 @@ no_button.bind("<Enter>", move_no)
 
 # Run app
 window.mainloop()
+
